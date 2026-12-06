@@ -721,7 +721,7 @@ export default function SinhalaFontGeneratorPage() {
   };
 
   return (
-    <div className="fixed inset-0 z-[90] w-screen h-screen overflow-hidden flex flex-col bg-[#F3F5F8] dark:bg-[#0B0F17] text-[#0F172A] dark:text-slate-100 transition-colors">
+    <div className="fixed inset-0 z-[90] w-full h-[100dvh] overflow-hidden flex flex-col bg-[#F3F5F8] dark:bg-[#0B0F17] text-[#0F172A] dark:text-slate-100 transition-colors">
       <input ref={fontUploadRef} type="file" accept=".ttf,.otf,.woff,.woff2" className="hidden" onChange={handleUploadCustomFont} />
       {/* TOP BAR */}
       <header className="h-[52px] shrink-0 bg-white dark:bg-[#111827] border-b border-[#E5E7EB] dark:border-slate-800 px-3 sm:px-4 flex items-center justify-between gap-3">
@@ -779,7 +779,7 @@ export default function SinhalaFontGeneratorPage() {
       {/* MAIN WORKSPACE */}
       <div className="flex-1 flex min-h-0 overflow-hidden">
         {/* LEFT FONT RAIL */}
-        <aside className={`shrink-0 bg-white dark:bg-[#111827] border-r border-[#E5E7EB] dark:border-slate-800 hidden md:flex flex-col transition-all duration-200 ${railCollapsed ? 'w-[44px]' : 'w-[260px]'}`}>
+        <aside className={`hidden md:flex shrink-0 bg-white dark:bg-[#111827] border-r border-[#E5E7EB] dark:border-slate-800 hidden md:flex flex-col transition-all duration-200 ${railCollapsed ? 'w-[44px]' : 'w-[260px]'}`}>
           {railCollapsed ? (
             <div className="flex flex-col items-center py-3">
               <button type="button" onClick={() => setRailCollapsed(false)} className="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
