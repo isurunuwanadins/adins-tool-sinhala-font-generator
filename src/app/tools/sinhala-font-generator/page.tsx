@@ -1088,3 +1088,5 @@ export default function SinhalaFontGeneratorPage() {
     </div>
   );
 }
+
+// Copyright (c) 2026 Isuru Sameera (https://adins.lk)
